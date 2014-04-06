@@ -1,7 +1,7 @@
 Note - this project is currently in alpha development stage, the documentation here is not yet complete and may not be correct
 
 ## Overview
-* [Introduction(Introduction)
+* [Introduction](Introduction)
 * [Architecture](Architecture)
 * [Tool States](ToolStates)
 * [Drawing Geometry](DrawingGeometry)
