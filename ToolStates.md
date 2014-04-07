@@ -30,15 +30,14 @@ Returns: nothing
 
 ***
 
-`function activate(element, whichMouseButton)`
+`function activate(element, mouseButtonMask)`
 
 Parameters:
 * element - the DOM node for an [enabled element](https://github.com/chafey/cornerstone/wiki/enabled-element) to transition the tool into the _activate_ state
-* whichMouseButton - the mouse button to activate the tool with:
-  * 0 = mouse wheel
+* mouseButtonMask - a bit field indicating which mouse buttons to capture.  Defaults to 1 if no value is provided.
   * 1 = left mouse button
   * 2 = middle mouse button
-  * 3 = right mouse button
+  * 4 = right mouse button
 
 Returns: nothing
 
