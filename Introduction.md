@@ -1,9 +1,9 @@
 In cornerstone, a tool is what makes an image interactive.  A tool has the following characteristics:
 
 1. Responds to user input such as mouse events, touch events or key presses.  These events can happen on the enabled element or on other HTML controls on the page.
-2. May modify the [viewport](Viewport) settings associated with an [enabled element](enabled-element). (e.g. adjust the zoom or pan properties - done via the [setViewport API](setViewport-api))
-3. May [draw geometry](Drawing-Geometry-With-Tools) on the image (e.g. the line in a length measurement)
-4. May [draw text](Drawing-Text-With-Tools) on the image (e.g. the length in mm of the length measurement)
+2. May modify the [viewport](https://github.com/chafey/cornerstone/wiki/viewport) settings associated with an [enabled element](https://github.com/chafey/cornerstone/wiki/enabled-element). (e.g. adjust the zoom or pan properties - done via the [setViewport API](setViewport-api))
+3. May [draw geometry](DrawingGeometry) on the image (e.g. the line in a length measurement)
+4. May [draw text](DrawingText) on the image (e.g. the length in mm of the length measurement)
 
 Due the variety of image types, user preferences, input mechanisms and functionality, a number of different interaction paradigms are necessary in medical imaging applications.  Here are some examples to illustrate this:
 
