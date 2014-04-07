@@ -12,3 +12,6 @@ Note - this project is currently in alpha development stage, the documentation h
 * [Tools Design goals and status](ToolsDesignGoalsandStatus)
 * [DICOM GSPS Save/Restore Workflow Example](DICOM-GSPS-Save/Restore Workflow)
 * [HOWTO build your own tool](ToolHowTo)
+
+## Stacks
+* [Image Stacks](ImageStacks)
