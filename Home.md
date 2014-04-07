@@ -6,6 +6,7 @@ Note - this project is currently in alpha development stage, the documentation h
 * [Tool States](ToolStates)
 * [Drawing Geometry](DrawingGeometry)
 * [Drawing Text](DrawingText)
+* [Handle Management](HandleManagement)
 * [Data Management](DataManagement)
 * [Tool Data Context](ToolDataContext)
 * [Tools Design goals and status](ToolsDesignGoalsandStatus)
