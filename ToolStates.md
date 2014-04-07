@@ -15,7 +15,7 @@ Developers are responsible for transitioning the tool state of cornerstone tools
 `function enable(element)`
 
 Parameters:
-* element - the DOM node for an [enabled element](enabled-element) to transition the tool into the _enabled_ state.
+* element - the DOM node for an [enabled element](https://github.com/chafey/cornerstone/wiki/enabled-element) to transition the tool into the _enabled_ state.
 
 Returns: nothing
 
@@ -24,7 +24,7 @@ Returns: nothing
 `function disable(element)`
 
 Parameters:
-* element - the DOM node for an [enabled element](enabled-element) to transition the tool into the _disabled_ state.
+* element - the DOM node for an [enabled element](https://github.com/chafey/cornerstone/wiki/enabled-element) to transition the tool into the _disabled_ state.
 
 Returns: nothing
 
@@ -33,7 +33,7 @@ Returns: nothing
 `function activate(element, whichMouseButton)`
 
 Parameters:
-* element - the DOM node for an [enabled element](enabled-element) to transition the tool into the _activate_ state
+* element - the DOM node for an [enabled element](https://github.com/chafey/cornerstone/wiki/enabled-element) to transition the tool into the _activate_ state
 * whichMouseButton - the mouse button to activate the tool with:
   * 0 = mouse wheel
   * 1 = left mouse button
@@ -47,7 +47,7 @@ Returns: nothing
 `function deactivate(element)`
 
 Parameters:
-* element - the DOM node for an [enabled element](enabled-element) to transition the tool into the _passive_ state
+* element - the DOM node for an [enabled element](https://github.com/chafey/cornerstone/wiki/enabled-element) to transition the tool into the _passive_ state
 
 Returns: nothing
 
