@@ -1,4 +1,4 @@
-Please see (this page)[https://github.com/chafey/cornerstone/wiki/architecture] for general architecture information about cornerstone.
+Please see [this page](https://github.com/chafey/cornerstone/wiki/architecture) for general architecture information about cornerstone.
 
 Details specific to cornerstoneTools:
 
