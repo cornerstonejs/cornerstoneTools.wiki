@@ -10,7 +10,7 @@ Note - this project is currently in alpha development stage, the documentation h
 * [Data Management](DataManagement)
 * [Tool Data Context](ToolDataContext)
 * [Tools Design goals and status](ToolsDesignGoalsandStatus)
-* [DICOM GSPS Save/Restore Workflow Example](DICOM-GSPS-Save/Restore Workflow)
+* [DICOM GSPS Save/Restore Workflow Example](DICOM-GSPS-Save)
 * [HOWTO build your own tool](ToolHowTo)
 
 ## Stacks
