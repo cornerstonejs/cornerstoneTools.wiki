@@ -9,7 +9,7 @@ It is often desired to draw this text near (or attached) to the geometry in a fo
 To address these issues, the function `setToFontCoordinateSystem()` was created that will modify the transformation matrix to be in [Pixel Coordinate System](https://github.com/chafey/cornerstone/wiki/Pixel-Coordinate-System) but zoomed out to make the font size transitions more smooth.  This function returns an object with the following properties:
 * fontSize - the fontSize to use to display text with the same height as 15pt text on a canvas context with a scale of 1.0.  You can use this when setting the font property on the canvas context.
 * lineHeight - the height of a line at that font size.  This is useful when you need to draw multiple lines of text as the distance between them varies depending upon the viewport scale.  
-* fontScale - the actual scale applied to the transformation matrix from the [Pixel Coordinate System](pixel-coordinate-system).  Divide coordinates in the Pixel Coordinate System by this number to convert them to the transformation matrix applied by setToFontCoordinateSystem()
+* fontScale - the actual scale applied to the transformation matrix from the [Pixel Coordinate System](Pixel-Coordinate-System).  Divide coordinates in the Pixel Coordinate System by this number to convert them to the transformation matrix applied by setToFontCoordinateSystem()
 
 NOTE: `setToFontCoordinateSystem()` currently takes the desired on screen font size as a parameter,
 need to decide if we should remove this and always return it relative to 15px or allow the 
