@@ -2,7 +2,7 @@ The tools are currently being designed - this page captures my notes on the desi
 
 Design goals for tools:
 * Tools will draw themselves using HTML5 Canvas calls
-* Tools usually work in the [Pixel Coordinate System](pixel-coordinate-system) and it should be easy for them to draw with canvas in that coordinate system.  
+* Tools usually work in the [Pixel Coordinate System](Pixel-Coordinate-System) and it should be easy for them to draw with canvas in that coordinate system.  
 * A cornerstone tools library should provide functionality to make it easier to write tools - but use of such functionality should not be required.  For example:
   * drawing "handles" which can adjust measurement tools
   * drawing text so it doesn't overlap the measurement itself (maybe with a line connecting it to an anchor on the measurement)
