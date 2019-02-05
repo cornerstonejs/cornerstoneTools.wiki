@@ -1,3 +1,5 @@
+> This documentation is for a much older version of `cornerstone-tools`. While it may still loosely apply, more recent information can be found at [https://tools.cornerstonejs.org](https://tools.cornerstonejs.org)
+
 Tools often need to manage data at different scopes.  Here are some examples:
 
 1. A length measurement tool could store state in the _ImageId specific_ scope if the measurement only applied to a single [ImageId](https://github.com/chafey/cornerstone/wiki/ImageIds).  In this case, the length measurement would only appear when its corresponding [imageId](https://github.com/chafey/cornerstone/wiki/ImageIds) is visible.  It would not be visible if the user displayed a different [ImageId](https://github.com/chafey/cornerstone/wiki/ImageIds) in the [enabled element](https://github.com/chafey/cornerstone/wiki/enabled-element).  If two different enabled elements displayed the same ImageId, it should show up on both.  This is the most commonly desired behavior and is therefore the default for cornerstone.
