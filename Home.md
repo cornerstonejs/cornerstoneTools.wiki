@@ -1,4 +1,4 @@
-Note - this project is currently in alpha development stage, the documentation here is not yet complete and may not be correct
+> This documentation is for a much older version of `cornerstone-tools`. While it may still loosely apply, more recent information can be found at [https://tools.cornerstonejs.org](https://tools.cornerstonejs.org)
 
 ## Overview
 * [Introduction](Introduction)
