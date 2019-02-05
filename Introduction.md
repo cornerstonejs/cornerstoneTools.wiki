@@ -1,3 +1,5 @@
+> This documentation is for a much older version of `cornerstone-tools`. While it may still loosely apply, more recent information can be found at [https://tools.cornerstonejs.org](https://tools.cornerstonejs.org)
+
 In cornerstone, a tool is what makes an image interactive.  A tool has the following characteristics:
 
 1. Responds to user input such as mouse events, touch events or key presses.  These events can happen on the enabled element or on other HTML controls on the page.
