@@ -1,3 +1,5 @@
+> This documentation is for a much older version of `cornerstone-tools`. While it may still loosely apply, more recent information can be found at [https://tools.cornerstonejs.org](https://tools.cornerstonejs.org)
+
 Tools often have data associated with them.  For example, a length measurement tool might need to keep track of the starting and ending [pixel coordinates](https://github.com/chafey/cornerstone/wiki/Pixel-Coordinate-System) of the length measurement and which [ImageId](https://github.com/chafey/cornerstone/wiki/ImageIds) it is associated with.  The cornerstone tools library addresses this by providing the following API functions to work with tool specific data:
 
 ***
