@@ -1,3 +1,5 @@
+> This documentation is for a much older version of `cornerstone-tools`. While it may still loosely apply, more recent information can be found at [https://tools.cornerstonejs.org](https://tools.cornerstonejs.org)
+
 Please see [this page](https://github.com/chafey/cornerstone/wiki/architecture) for general architecture information about cornerstone.
 
 Details specific to cornerstoneTools:
