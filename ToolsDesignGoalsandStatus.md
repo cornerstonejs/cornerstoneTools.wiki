@@ -1,3 +1,5 @@
+> This documentation is for a much older version of `cornerstone-tools`. While it may still loosely apply, more recent information can be found at [https://tools.cornerstonejs.org](https://tools.cornerstonejs.org)
+
 The tools are currently being designed - this page captures my notes on the design goals and issues
 
 Design goals for tools:
