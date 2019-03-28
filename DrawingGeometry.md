@@ -9,7 +9,7 @@ To draw lines with a consistent on screen line width, you must take into account
 ```
 function onImageRendered(e) {
    cornerstoneCore.setToPixelCoordinateSystem(e.detail.enabledElement, e.detail.canvasContext);  
-   var context = e.detail.context;
+   var context = e.detail.canvasContext;
    context.beginPath(); 
    context.lineWidth = 1 / e.detail.viewport.scale;
    context.rect(10,10,10,10);
